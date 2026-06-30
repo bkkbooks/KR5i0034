@@ -1,0 +1,37 @@
+canonical_identifier: bkk:krp/KR5i0034/YP-C/v1
+canonical_location: https://kanripo.org/bkk/KR5i0034/YP-C/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 五百靈官爵位姓氏總錄
+  date: '2015-08-29 17:49:38.567847'
+  source:
+    repository: kanripo
+    path: KR5i0034
+  image_base_urls:
+    CK-KZ: http://img.kanripo.org/daoist/dzjy/CK-KZ/
+    YP-C: http://img.kanripo.org/daoist/dzjy/JY-C/
+  edition:
+    short: YP-C
+    label: 【原版道藏輯要】
+entity_encoding:
+  identifier: bkk:encoding/kanripo-pua-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+assets:
+  parts:
+  - {seq: 1, filename: KR5i0034_001-YP-C.yaml, hash: 'sha256:1665a8ba009118079c683592886ed0bb0afe7fc5ede3e044006e920213fc78af'}
+  markers:
+  - {seq: 1, role: markers, filename: assets/KR5i0034_001-YP-C.markers.yaml, hash: 'sha256:3e907675882de9c26f753961667298794143fd11d4cb02b4d2fc1bf5edddab93'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: YP-C_KR5i0034_08douji-11-0106b
+    span:
+    - body
+    - 0
+    - 3675
+  label: juan 001
+  type: section
+  level: 1
+hash: sha256:6a9179ea16efe405501560227f5d00f148415e91cdcd7bf18285da31dac9336e
