@@ -1047,6 +1047,7 @@ markers:
   - {type: 'kr:non-cjk', offset: 2537, content: '[', id: KR5i0034_CK-KZ_001-bkkkrnonc6}
   - {type: punctuation, offset: 2538, content: /, id: KR5i0034_CK-KZ_001-bkkpn1}
   - {type: punctuation, offset: 2538, content: (, id: KR5i0034_CK-KZ_001-bkkpn2}
+  - {type: voice, offset: 2538, length: 2, name: note, id: n1}
   - {type: 'kr:non-cjk', offset: 2539, content: '*', id: KR5i0034_CK-KZ_001-bkkkrnonc7}
   - {type: punctuation, offset: 2540, content: ), id: KR5i0034_CK-KZ_001-bkkpn3}
   - {type: 'kr:non-cjk', offset: 2540, content: ']', id: KR5i0034_CK-KZ_001-bkkkrnonc8}
@@ -1054,6 +1055,7 @@ markers:
   - {type: 'kr:non-cjk', offset: 2546, content: '[', id: KR5i0034_CK-KZ_001-bkkkrnonc9}
   - {type: punctuation, offset: 2547, content: /, id: KR5i0034_CK-KZ_001-bkkpn4}
   - {type: punctuation, offset: 2547, content: (, id: KR5i0034_CK-KZ_001-bkkpn5}
+  - {type: voice, offset: 2547, length: 2, name: note, id: n2}
   - {type: 'kr:non-cjk', offset: 2548, content: '*', id: KR5i0034_CK-KZ_001-bkkkrnonc10}
   - {type: punctuation, offset: 2549, content: ), id: KR5i0034_CK-KZ_001-bkkpn6}
   - {type: 'kr:non-cjk', offset: 2549, content: ']', id: KR5i0034_CK-KZ_001-bkkkrnonc11}
@@ -1064,6 +1066,7 @@ markers:
   - {type: 'kr:non-cjk', offset: 2555, content: '[', id: KR5i0034_CK-KZ_001-bkkkrnonc12}
   - {type: punctuation, offset: 2556, content: /, id: KR5i0034_CK-KZ_001-bkkpn7}
   - {type: punctuation, offset: 2556, content: (, id: KR5i0034_CK-KZ_001-bkkpn8}
+  - {type: voice, offset: 2556, length: 2, name: note, id: n3}
   - {type: 'kr:non-cjk', offset: 2557, content: '*', id: KR5i0034_CK-KZ_001-bkkkrnonc13}
   - {type: punctuation, offset: 2558, content: ), id: KR5i0034_CK-KZ_001-bkkpn9}
   - {type: 'kr:non-cjk', offset: 2558, content: ']', id: KR5i0034_CK-KZ_001-bkkkrnonc14}
@@ -1071,6 +1074,7 @@ markers:
   - {type: 'kr:non-cjk', offset: 2564, content: '[', id: KR5i0034_CK-KZ_001-bkkkrnonc15}
   - {type: punctuation, offset: 2565, content: /, id: KR5i0034_CK-KZ_001-bkkpn10}
   - {type: punctuation, offset: 2565, content: (, id: KR5i0034_CK-KZ_001-bkkpn11}
+  - {type: voice, offset: 2565, length: 2, name: note, id: n4}
   - {type: 'kr:non-cjk', offset: 2566, content: '*', id: KR5i0034_CK-KZ_001-bkkkrnonc16}
   - {type: punctuation, offset: 2567, content: ), id: KR5i0034_CK-KZ_001-bkkpn12}
   - {type: 'kr:non-cjk', offset: 2567, content: ']', id: KR5i0034_CK-KZ_001-bkkkrnonc17}
@@ -1081,6 +1085,7 @@ markers:
   - {type: 'kr:non-cjk', offset: 2573, content: '[', id: KR5i0034_CK-KZ_001-bkkkrnonc18}
   - {type: punctuation, offset: 2574, content: /, id: KR5i0034_CK-KZ_001-bkkpn13}
   - {type: punctuation, offset: 2574, content: (, id: KR5i0034_CK-KZ_001-bkkpn14}
+  - {type: voice, offset: 2574, length: 2, name: note, id: n5}
   - {type: 'kr:non-cjk', offset: 2575, content: '*', id: KR5i0034_CK-KZ_001-bkkkrnonc19}
   - {type: punctuation, offset: 2576, content: ), id: KR5i0034_CK-KZ_001-bkkpn15}
   - {type: 'kr:non-cjk', offset: 2576, content: ']', id: KR5i0034_CK-KZ_001-bkkkrnonc20}
@@ -1462,4 +1467,4 @@ markers:
 
       ', id: KR5i0034_CK-KZ_001-bkkkrnewl293}
   back: []
-hash: sha256:1a378a61aacf2595d9713e5c6d10068a593bd4249a5a7b5603e103e76ede5651
+hash: sha256:2960af6d2e271c7ae54354fda6631743e4b8a5d1d4e574c74459e8742439ce74
